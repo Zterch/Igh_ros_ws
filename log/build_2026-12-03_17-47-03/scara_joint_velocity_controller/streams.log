@@ -1,0 +1,82 @@
+[0.010s] Invoking command in '/home/user/RosPrj/Igh_ros_ws/build/scara_joint_velocity_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/user/RosPrj/Igh_ros_ws/src/ecat_ros2_workshop/scara_controllers/scara_joint_velocity_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller
+[0.019s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.179s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.185s] -- Found controller_interface: 4.50.0 (/opt/ros/jazzy/share/controller_interface/cmake)
+[0.231s] -- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.243s] -- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.255s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.270s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.457s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.460s] -- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.528s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[0.545s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[0.564s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.663s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0")  
+[0.800s] -- Found ament_cmake_gtest: 2.5.7 (/opt/ros/jazzy/share/ament_cmake_gtest/cmake)
+[0.802s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.868s] -- Configuring done (0.9s)
+[0.886s] -- Generating done (0.0s)
+[0.889s] -- Build files have been written to: /home/user/RosPrj/Igh_ros_ws/build/scara_joint_velocity_controller
+[0.904s] Invoked command in '/home/user/RosPrj/Igh_ros_ws/build/scara_joint_velocity_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/user/RosPrj/Igh_ros_ws/src/ecat_ros2_workshop/scara_controllers/scara_joint_velocity_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller
+[0.904s] Invoking command in '/home/user/RosPrj/Igh_ros_ws/build/scara_joint_velocity_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user/RosPrj/Igh_ros_ws/build/scara_joint_velocity_controller -- -j24 -l24
+[0.943s] [ 50%] [32mBuilding CXX object CMakeFiles/scara_joint_velocity_controller.dir/src/scara_joint_velocity_controller.cpp.o[0m
+[1.144s] In file included from [01m[K/home/user/RosPrj/Igh_ros_ws/src/ecat_ros2_workshop/scara_controllers/scara_joint_velocity_controller/include/scara_joint_velocity_controller/scara_joint_velocity_controller.hpp:27[m[K,
+[1.144s]                  from [01m[K/home/user/RosPrj/Igh_ros_ws/src/ecat_ros2_workshop/scara_controllers/scara_joint_velocity_controller/src/scara_joint_velocity_controller.cpp:15[m[K:
+[1.144s] [01m[K/opt/ros/jazzy/include/realtime_tools/realtime_tools/realtime_buffer.h:25:2:[m[K [01;35m[Kwarning: [m[K#warning "This header include is deprecated. Please update your code to use 'realtime_buffer.hpp' header." [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wcpp-Wcpp]8;;[m[K]
+[1.144s]    25 | #[01;35m[Kwarning[m[K \
+[1.144s]       |  [01;35m[K^~~~~~~[m[K
+[3.257s] [01m[K/home/user/RosPrj/Igh_ros_ws/src/ecat_ros2_workshop/scara_controllers/scara_joint_velocity_controller/src/scara_joint_velocity_controller.cpp:[m[K In member function ‘[01m[Kvirtual controller_interface::return_type scara_joint_velocity_controller::ScaraJointVelocityController::[01;32m[Kupdate[m[K(const rclcpp::Time&, const rclcpp::Duration&)[m[K’:
+[3.257s] [01m[K/home/user/RosPrj/Igh_ros_ws/src/ecat_ros2_workshop/scara_controllers/scara_joint_velocity_controller/src/scara_joint_velocity_controller.cpp:188:46:[m[K [01;35m[Kwarning: [m[K‘[01m[Kdouble hardware_interface::LoanedStateInterface::[01;32m[Kget_value[m[K() const[m[K’ is deprecated: Use std::optional<T> get_optional() instead to retrieve the value. This method will be removed by the ROS 2 Kilted Kaiju release. [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[3.257s]   188 |     double q = [01;35m[Kstate_interfaces_[j].get_value()[m[K;
+[3.257s]       |                [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[3.257s] In file included from [01m[K/opt/ros/jazzy/include/controller_interface/controller_interface/controller_interface_base.hpp:31[m[K,
+[3.257s]                  from [01m[K/opt/ros/jazzy/include/controller_interface/controller_interface/controller_interface.hpp:21[m[K,
+[3.257s]                  from [01m[K/home/user/RosPrj/Igh_ros_ws/src/ecat_ros2_workshop/scara_controllers/scara_joint_velocity_controller/include/scara_joint_velocity_controller/scara_joint_velocity_controller.hpp:22[m[K:
+[3.257s] [01m[K/opt/ros/jazzy/include/hardware_interface/hardware_interface/loaned_state_interface.hpp:99:10:[m[K [01;36m[Knote: [m[Kdeclared here
+[3.257s]    99 |   double [01;36m[Kget_value[m[K() const
+[3.257s]       |          [01;36m[K^~~~~~~~~[m[K
+[3.257s] [01m[K/home/user/RosPrj/Igh_ros_ws/src/ecat_ros2_workshop/scara_controllers/scara_joint_velocity_controller/src/scara_joint_velocity_controller.cpp:196:39:[m[K [01;35m[Kwarning: [m[Kignoring return value of ‘[01m[Kbool hardware_interface::LoanedCommandInterface::[01;32m[Kset_value[m[K(const T&, unsigned int) [35m[K[with T = double][m[K[m[K’, declared with attribute ‘[01m[Knodiscard[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-result-Wunused-result]8;;[m[K]
+[3.258s]   196 |       [01;35m[Kcommand_interfaces_[j].set_value(command)[m[K;
+[3.258s]       |       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~[m[K
+[3.258s] In file included from [01m[K/opt/ros/jazzy/include/controller_interface/controller_interface/controller_interface_base.hpp:30[m[K:
+[3.258s] [01m[K/opt/ros/jazzy/include/hardware_interface/hardware_interface/loaned_command_interface.hpp:118:22:[m[K [01;36m[Knote: [m[Kdeclared here
+[3.258s]   118 |   [[nodiscard]] bool [01;36m[Kset_value[m[K(const T & value, unsigned int max_tries = 10)
+[3.258s]       |                      [01;36m[K^~~~~~~~~[m[K
+[3.258s] [01m[K/home/user/RosPrj/Igh_ros_ws/src/ecat_ros2_workshop/scara_controllers/scara_joint_velocity_controller/src/scara_joint_velocity_controller.cpp:202:39:[m[K [01;35m[Kwarning: [m[Kignoring return value of ‘[01m[Kbool hardware_interface::LoanedCommandInterface::[01;32m[Kset_value[m[K(const T&, unsigned int) [35m[K[with T = double][m[K[m[K’, declared with attribute ‘[01m[Knodiscard[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-result-Wunused-result]8;;[m[K]
+[3.258s]   202 |       [01;35m[Kcommand_interfaces_[j].set_value(command)[m[K;
+[3.258s]       |       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~[m[K
+[3.258s] [01m[K/opt/ros/jazzy/include/hardware_interface/hardware_interface/loaned_command_interface.hpp:118:22:[m[K [01;36m[Knote: [m[Kdeclared here
+[3.258s]   118 |   [[nodiscard]] bool [01;36m[Kset_value[m[K(const T & value, unsigned int max_tries = 10)
+[3.258s]       |                      [01;36m[K^~~~~~~~~[m[K
+[7.663s] [100%] [32m[1mLinking CXX shared library libscara_joint_velocity_controller.so[0m
+[7.903s] [100%] Built target scara_joint_velocity_controller
+[7.911s] Invoked command in '/home/user/RosPrj/Igh_ros_ws/build/scara_joint_velocity_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user/RosPrj/Igh_ros_ws/build/scara_joint_velocity_controller -- -j24 -l24
+[7.912s] Invoking command in '/home/user/RosPrj/Igh_ros_ws/build/scara_joint_velocity_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/user/RosPrj/Igh_ros_ws/build/scara_joint_velocity_controller
+[7.917s] -- Install configuration: ""
+[7.917s] -- Execute custom install script
+[7.917s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller/share/scara_joint_velocity_controller//controller_plugin.xml
+[7.923s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller/include/scara_joint_velocity_controller/scara_joint_velocity_controller.hpp
+[7.929s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller/include/scara_joint_velocity_controller/visibility_control.h
+[7.935s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller/lib/libscara_joint_velocity_controller.so
+[7.942s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller/share/scara_joint_velocity_controller/environment/library_path.sh
+[7.948s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller/share/scara_joint_velocity_controller/environment/library_path.dsv
+[7.954s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller/share/ament_index/resource_index/package_run_dependencies/scara_joint_velocity_controller
+[7.960s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller/share/ament_index/resource_index/parent_prefix_path/scara_joint_velocity_controller
+[7.966s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller/share/scara_joint_velocity_controller/environment/ament_prefix_path.sh
+[7.971s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller/share/scara_joint_velocity_controller/environment/ament_prefix_path.dsv
+[7.978s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller/share/scara_joint_velocity_controller/environment/path.sh
+[7.983s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller/share/scara_joint_velocity_controller/environment/path.dsv
+[7.989s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller/share/scara_joint_velocity_controller/local_setup.bash
+[7.995s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller/share/scara_joint_velocity_controller/local_setup.sh
+[8.001s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller/share/scara_joint_velocity_controller/local_setup.zsh
+[8.006s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller/share/scara_joint_velocity_controller/local_setup.dsv
+[8.012s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller/share/scara_joint_velocity_controller/package.dsv
+[8.019s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller/share/ament_index/resource_index/packages/scara_joint_velocity_controller
+[8.025s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller/share/ament_index/resource_index/controller_interface__pluginlib__plugin/scara_joint_velocity_controller
+[8.031s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller/share/scara_joint_velocity_controller/cmake/ament_cmake_export_dependencies-extras.cmake
+[8.038s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller/share/scara_joint_velocity_controller/cmake/ament_cmake_export_include_directories-extras.cmake
+[8.045s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller/share/scara_joint_velocity_controller/cmake/ament_cmake_export_libraries-extras.cmake
+[8.051s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller/share/scara_joint_velocity_controller/cmake/scara_joint_velocity_controllerConfig.cmake
+[8.056s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller/share/scara_joint_velocity_controller/cmake/scara_joint_velocity_controllerConfig-version.cmake
+[8.062s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller/share/scara_joint_velocity_controller/package.xml
+[8.070s] Invoked command in '/home/user/RosPrj/Igh_ros_ws/build/scara_joint_velocity_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/user/RosPrj/Igh_ros_ws/build/scara_joint_velocity_controller

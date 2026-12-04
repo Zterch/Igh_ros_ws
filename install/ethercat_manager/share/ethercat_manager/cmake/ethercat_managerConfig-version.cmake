@@ -1,0 +1,1 @@
+/home/user/RosPrj/Igh_ros_ws/build/ethercat_manager/ament_cmake_core/ethercat_managerConfig-version.cmake

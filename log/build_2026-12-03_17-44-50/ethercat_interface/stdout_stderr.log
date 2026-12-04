@@ -1,0 +1,16 @@
+[  8%] [32mBuilding CXX object CMakeFiles/ethercat_interface.dir/src/ec_master.cpp.o[0m
+[ 16%] [32mBuilding CXX object CMakeFiles/ethercat_interface.dir/src/ec_pdo_single_interface_channel_manager.cpp.o[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/ethercat_interface.dir/src/ec_pdo_channel_manager.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/ethercat_interface.dir/src/ec_pdo_group_interface_channel_manager.cpp.o[0m
+[ 41%] [32mBuilding CXX object gmock/CMakeFiles/gmock.dir/opt/ros/jazzy/src/gtest_vendor/src/gtest-all.cc.o[0m
+[ 50%] [32mBuilding CXX object gmock/CMakeFiles/gmock.dir/src/gmock-all.cc.o[0m
+[ 58%] [32mBuilding CXX object gmock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o[0m
+[ 66%] [32m[1mLinking CXX static library libgmock_main.a[0m
+[ 66%] Built target gmock_main
+[ 75%] [32m[1mLinking CXX shared library libethercat_interface.so[0m
+[ 75%] Built target ethercat_interface
+[ 83%] [32m[1mLinking CXX static library libgmock.a[0m
+[ 83%] Built target gmock
+[ 91%] [32mBuilding CXX object CMakeFiles/test_ec_pdo_channel_manager.dir/test/test_ec_pdo_channel_manager.cpp.o[0m
+[100%] [32m[1mLinking CXX executable test_ec_pdo_channel_manager[0m
+[100%] Built target test_ec_pdo_channel_manager

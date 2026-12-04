@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/user/RosPrj/Igh_ros_ws/build/ethercat_msgs/rosidl_generator_py/ethercat_msgs/ethercat_msgs_s__rosidl_typesupport_c.so" "TARGETS" "ethercat_msgs_s__rosidl_typesupport_c" "DESTINATION" "lib/python3.12/site-packages/ethercat_msgs")

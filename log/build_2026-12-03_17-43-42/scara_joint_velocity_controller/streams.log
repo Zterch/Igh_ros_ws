@@ -1,0 +1,35 @@
+[0.012s] Invoking command in '/home/user/RosPrj/Igh_ros_ws/build/scara_joint_velocity_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/user/RosPrj/Igh_ros_ws/src/ecat_ros2_workshop/scara_controllers/scara_joint_velocity_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller
+[0.218s] -- The C compiler identification is GNU 13.3.0
+[0.386s] -- The CXX compiler identification is GNU 13.3.0
+[0.404s] -- Detecting C compiler ABI info
+[0.479s] -- Detecting C compiler ABI info - done
+[0.488s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.488s] -- Detecting C compile features
+[0.488s] -- Detecting C compile features - done
+[0.495s] -- Detecting CXX compiler ABI info
+[0.568s] -- Detecting CXX compiler ABI info - done
+[0.575s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.575s] -- Detecting CXX compile features
+[0.576s] -- Detecting CXX compile features - done
+[0.578s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.690s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.745s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.784s] [31mCMake Error at CMakeLists.txt:15 (find_package):
+[0.784s]   By not providing "Findcontroller_interface.cmake" in CMAKE_MODULE_PATH this
+[0.784s]   project has asked CMake to find a package configuration file provided by
+[0.784s]   "controller_interface", but CMake did not find one.
+[0.784s] 
+[0.784s]   Could not find a package configuration file provided by
+[0.784s]   "controller_interface" with any of the following names:
+[0.784s] 
+[0.784s]     controller_interfaceConfig.cmake
+[0.784s]     controller_interface-config.cmake
+[0.784s] 
+[0.784s]   Add the installation prefix of "controller_interface" to CMAKE_PREFIX_PATH
+[0.784s]   or set "controller_interface_DIR" to a directory containing one of the
+[0.784s]   above files.  If "controller_interface" provides a separate development
+[0.784s]   package or SDK, be sure it has been installed.
+[0.784s] 
+[0.785s] [0m
+[0.785s] -- Configuring incomplete, errors occurred!
+[0.787s] Invoked command in '/home/user/RosPrj/Igh_ros_ws/build/scara_joint_velocity_controller' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/user/RosPrj/Igh_ros_ws/src/ecat_ros2_workshop/scara_controllers/scara_joint_velocity_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller

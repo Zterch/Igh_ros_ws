@@ -1,0 +1,22 @@
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_bringup/share/scara_bringup/launch/scara.launch.py
+-- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_bringup/share/scara_bringup/launch/scara_ecat.launch.py
+-- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_bringup/share/scara_bringup/launch/scara_fsoe_ecat.launch.py
+-- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_bringup/share/scara_bringup/launch/scara_gazebo.launch.py
+-- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_bringup/share/scara_bringup/config/scara_vel_sp_config.yaml
+-- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_bringup/share/ament_index/resource_index/package_run_dependencies/scara_bringup
+-- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_bringup/share/ament_index/resource_index/parent_prefix_path/scara_bringup
+-- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_bringup/share/scara_bringup/environment/ament_prefix_path.sh
+-- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_bringup/share/scara_bringup/environment/ament_prefix_path.dsv
+-- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_bringup/share/scara_bringup/environment/path.sh
+-- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_bringup/share/scara_bringup/environment/path.dsv
+-- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_bringup/share/scara_bringup/local_setup.bash
+-- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_bringup/share/scara_bringup/local_setup.sh
+-- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_bringup/share/scara_bringup/local_setup.zsh
+-- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_bringup/share/scara_bringup/local_setup.dsv
+-- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_bringup/share/scara_bringup/package.dsv
+-- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_bringup/share/ament_index/resource_index/packages/scara_bringup
+-- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_bringup/share/scara_bringup/cmake/scara_bringupConfig.cmake
+-- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_bringup/share/scara_bringup/cmake/scara_bringupConfig-version.cmake
+-- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/scara_bringup/share/scara_bringup/package.xml

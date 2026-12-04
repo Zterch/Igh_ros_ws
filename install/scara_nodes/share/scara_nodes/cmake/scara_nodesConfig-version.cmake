@@ -1,0 +1,1 @@
+/home/user/RosPrj/Igh_ros_ws/build/scara_nodes/ament_cmake_core/scara_nodesConfig-version.cmake

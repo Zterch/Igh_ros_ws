@@ -1,0 +1,1 @@
+/home/user/RosPrj/Igh_ros_ws/build/scara_joint_velocity_controller/ament_cmake_core/scara_joint_velocity_controllerConfig.cmake

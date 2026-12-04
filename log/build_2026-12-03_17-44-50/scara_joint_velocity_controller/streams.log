@@ -1,0 +1,22 @@
+[0.011s] Invoking command in '/home/user/RosPrj/Igh_ros_ws/build/scara_joint_velocity_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/user/RosPrj/Igh_ros_ws/src/ecat_ros2_workshop/scara_controllers/scara_joint_velocity_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller
+[0.019s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.229s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.249s] [31mCMake Error at CMakeLists.txt:15 (find_package):
+[0.250s]   By not providing "Findcontroller_interface.cmake" in CMAKE_MODULE_PATH this
+[0.250s]   project has asked CMake to find a package configuration file provided by
+[0.250s]   "controller_interface", but CMake did not find one.
+[0.250s] 
+[0.250s]   Could not find a package configuration file provided by
+[0.250s]   "controller_interface" with any of the following names:
+[0.250s] 
+[0.250s]     controller_interfaceConfig.cmake
+[0.250s]     controller_interface-config.cmake
+[0.250s] 
+[0.250s]   Add the installation prefix of "controller_interface" to CMAKE_PREFIX_PATH
+[0.250s]   or set "controller_interface_DIR" to a directory containing one of the
+[0.250s]   above files.  If "controller_interface" provides a separate development
+[0.250s]   package or SDK, be sure it has been installed.
+[0.250s] 
+[0.251s] [0m
+[0.251s] -- Configuring incomplete, errors occurred!
+[0.261s] Invoked command in '/home/user/RosPrj/Igh_ros_ws/build/scara_joint_velocity_controller' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/user/RosPrj/Igh_ros_ws/src/ecat_ros2_workshop/scara_controllers/scara_joint_velocity_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/user/RosPrj/Igh_ros_ws/install/scara_joint_velocity_controller

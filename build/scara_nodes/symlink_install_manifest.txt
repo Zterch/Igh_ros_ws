@@ -1,0 +1,16 @@
+/home/user/RosPrj/Igh_ros_ws/install/scara_nodes/lib/scara_nodes/trajectory_publisher.py
+/home/user/RosPrj/Igh_ros_ws/install/scara_nodes/share/ament_index/resource_index/package_run_dependencies/scara_nodes
+/home/user/RosPrj/Igh_ros_ws/install/scara_nodes/share/ament_index/resource_index/parent_prefix_path/scara_nodes
+/home/user/RosPrj/Igh_ros_ws/install/scara_nodes/share/scara_nodes/environment/ament_prefix_path.sh
+/home/user/RosPrj/Igh_ros_ws/install/scara_nodes/share/scara_nodes/environment/ament_prefix_path.dsv
+/home/user/RosPrj/Igh_ros_ws/install/scara_nodes/share/scara_nodes/environment/path.sh
+/home/user/RosPrj/Igh_ros_ws/install/scara_nodes/share/scara_nodes/environment/path.dsv
+/home/user/RosPrj/Igh_ros_ws/install/scara_nodes/share/scara_nodes/local_setup.bash
+/home/user/RosPrj/Igh_ros_ws/install/scara_nodes/share/scara_nodes/local_setup.sh
+/home/user/RosPrj/Igh_ros_ws/install/scara_nodes/share/scara_nodes/local_setup.zsh
+/home/user/RosPrj/Igh_ros_ws/install/scara_nodes/share/scara_nodes/local_setup.dsv
+/home/user/RosPrj/Igh_ros_ws/install/scara_nodes/share/scara_nodes/package.dsv
+/home/user/RosPrj/Igh_ros_ws/install/scara_nodes/share/ament_index/resource_index/packages/scara_nodes
+/home/user/RosPrj/Igh_ros_ws/install/scara_nodes/share/scara_nodes/cmake/scara_nodesConfig.cmake
+/home/user/RosPrj/Igh_ros_ws/install/scara_nodes/share/scara_nodes/cmake/scara_nodesConfig-version.cmake
+/home/user/RosPrj/Igh_ros_ws/install/scara_nodes/share/scara_nodes/package.xml

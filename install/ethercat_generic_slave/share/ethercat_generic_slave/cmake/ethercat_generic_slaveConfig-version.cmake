@@ -1,0 +1,1 @@
+/home/user/RosPrj/Igh_ros_ws/build/ethercat_generic_slave/ament_cmake_core/ethercat_generic_slaveConfig-version.cmake

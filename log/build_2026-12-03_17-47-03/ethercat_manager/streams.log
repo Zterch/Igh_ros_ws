@@ -1,0 +1,72 @@
+[0.006s] Invoking command in '/home/user/RosPrj/Igh_ros_ws/build/ethercat_manager': AMENT_PREFIX_PATH=/home/user/RosPrj/Igh_ros_ws/install/ethercat_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/user/RosPrj/Igh_ros_ws/install/ethercat_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/user/RosPrj/Igh_ros_ws/install/ethercat_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/user/RosPrj/Igh_ros_ws/install/ethercat_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/user/RosPrj/Igh_ros_ws/src/ethercat_driver_ros2/ethercat_manager -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/user/RosPrj/Igh_ros_ws/install/ethercat_manager
+[0.045s] -- The C compiler identification is GNU 13.3.0
+[0.083s] -- The CXX compiler identification is GNU 13.3.0
+[0.096s] -- Detecting C compiler ABI info
+[0.160s] -- Detecting C compiler ABI info - done
+[0.166s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.166s] -- Detecting C compile features
+[0.166s] -- Detecting C compile features - done
+[0.173s] -- Detecting CXX compiler ABI info
+[0.245s] -- Detecting CXX compiler ABI info - done
+[0.252s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.252s] -- Detecting CXX compile features
+[0.252s] -- Detecting CXX compile features - done
+[0.255s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.372s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.434s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.470s] -- Found rclcpp: 28.1.23 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.507s] -- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.519s] -- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.537s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.559s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.627s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.630s] -- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.706s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[0.725s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[0.752s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.855s] -- Found ethercat_msgs: 2.0.0 (/home/user/RosPrj/Igh_ros_ws/install/ethercat_msgs/share/ethercat_msgs/cmake)
+[0.885s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.007s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.008s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.008s] -- Configured cppcheck include dirs: /home/user/RosPrj/Igh_ros_ws/src/ethercat_driver_ros2/ethercat_manager/include
+[1.008s] -- Configured cppcheck exclude dirs and/or files: 
+[1.009s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[1.009s] -- Configured cpplint exclude dirs and/or files: 
+[1.009s] -- Added test 'lint_cmake' to check CMake code style
+[1.010s] -- Added test 'uncrustify' to check C / C++ code style
+[1.010s] -- Configured uncrustify additional arguments: 
+[1.010s] -- Added test 'xmllint' to check XML markup files
+[1.013s] -- Configuring done (1.0s)
+[1.022s] -- Generating done (0.0s)
+[1.025s] -- Build files have been written to: /home/user/RosPrj/Igh_ros_ws/build/ethercat_manager
+[1.037s] Invoked command in '/home/user/RosPrj/Igh_ros_ws/build/ethercat_manager' returned '0': AMENT_PREFIX_PATH=/home/user/RosPrj/Igh_ros_ws/install/ethercat_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/user/RosPrj/Igh_ros_ws/install/ethercat_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/user/RosPrj/Igh_ros_ws/install/ethercat_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/user/RosPrj/Igh_ros_ws/install/ethercat_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/user/RosPrj/Igh_ros_ws/src/ethercat_driver_ros2/ethercat_manager -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/user/RosPrj/Igh_ros_ws/install/ethercat_manager
+[1.038s] Invoking command in '/home/user/RosPrj/Igh_ros_ws/build/ethercat_manager': AMENT_PREFIX_PATH=/home/user/RosPrj/Igh_ros_ws/install/ethercat_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/user/RosPrj/Igh_ros_ws/install/ethercat_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/user/RosPrj/Igh_ros_ws/install/ethercat_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/user/RosPrj/Igh_ros_ws/install/ethercat_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/user/RosPrj/Igh_ros_ws/build/ethercat_manager -- -j24 -l24
+[1.104s] [ 50%] [32mBuilding CXX object CMakeFiles/ethercat_sdo_srv_server.dir/src/ethercat_sdo_srv_server.cpp.o[0m
+[4.479s] [100%] [32m[1mLinking CXX executable ethercat_sdo_srv_server[0m
+[4.605s] [100%] Built target ethercat_sdo_srv_server
+[4.618s] Invoked command in '/home/user/RosPrj/Igh_ros_ws/build/ethercat_manager' returned '0': AMENT_PREFIX_PATH=/home/user/RosPrj/Igh_ros_ws/install/ethercat_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/user/RosPrj/Igh_ros_ws/install/ethercat_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/user/RosPrj/Igh_ros_ws/install/ethercat_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/user/RosPrj/Igh_ros_ws/install/ethercat_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/user/RosPrj/Igh_ros_ws/build/ethercat_manager -- -j24 -l24
+[4.618s] Invoking command in '/home/user/RosPrj/Igh_ros_ws/build/ethercat_manager': AMENT_PREFIX_PATH=/home/user/RosPrj/Igh_ros_ws/install/ethercat_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/user/RosPrj/Igh_ros_ws/install/ethercat_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/user/RosPrj/Igh_ros_ws/install/ethercat_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/user/RosPrj/Igh_ros_ws/install/ethercat_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/user/RosPrj/Igh_ros_ws/build/ethercat_manager
+[4.626s] -- Install configuration: ""
+[4.626s] -- Execute custom install script
+[4.626s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/ethercat_manager/lib/ethercat_manager/ethercat_sdo_srv_server
+[4.635s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/ethercat_manager/share/ethercat_manager/environment/library_path.sh
+[4.647s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/ethercat_manager/share/ethercat_manager/environment/library_path.dsv
+[4.655s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/ethercat_manager/share/ament_index/resource_index/package_run_dependencies/ethercat_manager
+[4.664s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/ethercat_manager/share/ament_index/resource_index/parent_prefix_path/ethercat_manager
+[4.671s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/ethercat_manager/share/ethercat_manager/environment/ament_prefix_path.sh
+[4.679s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/ethercat_manager/share/ethercat_manager/environment/ament_prefix_path.dsv
+[4.687s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/ethercat_manager/share/ethercat_manager/environment/path.sh
+[4.696s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/ethercat_manager/share/ethercat_manager/environment/path.dsv
+[4.706s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/ethercat_manager/share/ethercat_manager/local_setup.bash
+[4.715s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/ethercat_manager/share/ethercat_manager/local_setup.sh
+[4.724s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/ethercat_manager/share/ethercat_manager/local_setup.zsh
+[4.733s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/ethercat_manager/share/ethercat_manager/local_setup.dsv
+[4.743s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/ethercat_manager/share/ethercat_manager/package.dsv
+[4.752s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/ethercat_manager/share/ament_index/resource_index/packages/ethercat_manager
+[4.760s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/ethercat_manager/share/ethercat_manager/cmake/ament_cmake_export_include_directories-extras.cmake
+[4.769s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/ethercat_manager/share/ethercat_manager/cmake/ament_cmake_export_libraries-extras.cmake
+[4.776s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/ethercat_manager/share/ethercat_manager/cmake/ament_cmake_export_dependencies-extras.cmake
+[4.783s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/ethercat_manager/share/ethercat_manager/cmake/ethercat_managerConfig.cmake
+[4.790s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/ethercat_manager/share/ethercat_manager/cmake/ethercat_managerConfig-version.cmake
+[4.797s] -- Symlinking: /home/user/RosPrj/Igh_ros_ws/install/ethercat_manager/share/ethercat_manager/package.xml
+[4.806s] Invoked command in '/home/user/RosPrj/Igh_ros_ws/build/ethercat_manager' returned '0': AMENT_PREFIX_PATH=/home/user/RosPrj/Igh_ros_ws/install/ethercat_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/user/RosPrj/Igh_ros_ws/install/ethercat_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/user/RosPrj/Igh_ros_ws/install/ethercat_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/user/RosPrj/Igh_ros_ws/install/ethercat_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/user/RosPrj/Igh_ros_ws/build/ethercat_manager

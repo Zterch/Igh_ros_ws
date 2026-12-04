@@ -1,0 +1,267 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-8e384ac3fbf099cc6094.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				},
+				{
+					"build" : "ethercat_msgs__py",
+					"jsonFile" : "directory-ethercat_msgs__py-659505d602bf69d8b182.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/user/RosPrj/Igh_ros_ws/build/ethercat_msgs/ethercat_msgs__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "ethercat_msgs__rs",
+					"jsonFile" : "directory-ethercat_msgs__rs-59e15d94f2470fecbbcd.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/user/RosPrj/Igh_ros_ws/build/ethercat_msgs/ethercat_msgs__rs",
+					"targetIndexes" : 
+					[
+						14
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "ethercat_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_ethercat_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_ethercat_msgs_egg-12859c723b63f917ea8f.json",
+					"name" : "ament_cmake_python_build_ethercat_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_symlink_ethercat_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_symlink_ethercat_msgs-5389b5a85466d01ff902.json",
+					"name" : "ament_cmake_python_symlink_ethercat_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ethercat_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ethercat_msgs-b41f6e279758a90a4bf9.json",
+					"name" : "ethercat_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ethercat_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ethercat_msgs__cpp-b1c75a495abbcbeff69b.json",
+					"name" : "ethercat_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ethercat_msgs__py::@7bc8e52237c7f42251ec",
+					"jsonFile" : "target-ethercat_msgs__py-d1fba4d121e9aa0fa7e2.json",
+					"name" : "ethercat_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ethercat_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ethercat_msgs__rosidl_generator_c-3619f93fde32de61ce55.json",
+					"name" : "ethercat_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ethercat_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ethercat_msgs__rosidl_generator_py-0582c9f11a45fe04a5af.json",
+					"name" : "ethercat_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ethercat_msgs__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ethercat_msgs__rosidl_generator_type_description-3540df9da403c5f9b9a3.json",
+					"name" : "ethercat_msgs__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ethercat_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ethercat_msgs__rosidl_typesupport_c-5faf9ce25477a075f932.json",
+					"name" : "ethercat_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ethercat_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ethercat_msgs__rosidl_typesupport_cpp-70a982303858e1315f3d.json",
+					"name" : "ethercat_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ethercat_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ethercat_msgs__rosidl_typesupport_fastrtps_c-1f60dc432d9911182b84.json",
+					"name" : "ethercat_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ethercat_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ethercat_msgs__rosidl_typesupport_fastrtps_cpp-a64eda1ba3447bc345d0.json",
+					"name" : "ethercat_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ethercat_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ethercat_msgs__rosidl_typesupport_introspection_c-7e927a52dd49a4070d02.json",
+					"name" : "ethercat_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ethercat_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ethercat_msgs__rosidl_typesupport_introspection_cpp-50aeff31a5cc20567da0.json",
+					"name" : "ethercat_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "ethercat_msgs__rs::@7a751b3a000c59ccb6f3",
+					"jsonFile" : "target-ethercat_msgs__rs-92b4e88ea51ddf4b13a3.json",
+					"name" : "ethercat_msgs__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ethercat_msgs_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ethercat_msgs_s__rosidl_typesupport_c-4c803d743a5266f267d5.json",
+					"name" : "ethercat_msgs_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ethercat_msgs_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ethercat_msgs_s__rosidl_typesupport_fastrtps_c-99e4799c4d26f265782c.json",
+					"name" : "ethercat_msgs_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ethercat_msgs_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ethercat_msgs_s__rosidl_typesupport_introspection_c-918757f6558ddbe85915.json",
+					"name" : "ethercat_msgs_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ethercat_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ethercat_msgs_uninstall-62ef929069bf49eda1fe.json",
+					"name" : "ethercat_msgs_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-c9634c65b155dbacde1d.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/user/RosPrj/Igh_ros_ws/build/ethercat_msgs",
+		"source" : "/home/user/RosPrj/Igh_ros_ws/src/ethercat_driver_ros2/ethercat_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

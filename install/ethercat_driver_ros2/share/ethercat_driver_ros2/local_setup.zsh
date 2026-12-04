@@ -1,0 +1,1 @@
+/home/user/RosPrj/Igh_ros_ws/build/ethercat_driver_ros2/ament_cmake_environment_hooks/local_setup.zsh

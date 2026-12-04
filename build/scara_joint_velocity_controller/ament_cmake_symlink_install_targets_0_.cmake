@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/user/RosPrj/Igh_ros_ws/build/scara_joint_velocity_controller/libscara_joint_velocity_controller.so" "TARGETS" "scara_joint_velocity_controller" "RUNTIME_DESTINATION" "bin" "ARCHIVE_DESTINATION" "lib" "LIBRARY_DESTINATION" "lib")

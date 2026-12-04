@@ -1,0 +1,1 @@
+/home/user/RosPrj/Igh_ros_ws/build/scara_hardware/ament_cmake_environment_hooks/local_setup.bash

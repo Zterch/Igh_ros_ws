@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/user/RosPrj/Igh_ros_ws/build/ethercat_driver/libethercat_driver.so" "TARGETS" "ethercat_driver" "DESTINATION" "lib" "LIBRARY_DESTINATION" "lib" "RUNTIME_DESTINATION" "bin")
